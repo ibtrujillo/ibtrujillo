@@ -24,7 +24,7 @@ Full Stack Developer, Bachelor's degree in Systems Engineering (UNMSM), with mor
 
 - **Webmaster & Frontend Developer**, National University of San Marcos, Faculty of Economic Sciences, July 2025 – present. Progressive migration of websites to an AI-powered content management system, management of digital resources and integration of web analytics.
 - **Full Stack Developer**, National University of San Marcos, Faculty of Accounting Sciences, January 2025 – June 2025. Real-time web applications on a container-based architecture, database design and workflows to automate data processing.
-- **Full Stack Developer**, Clínica Maison de Santé, March 2024 – September 2024. Development of web applications and modules, KPI and NPS analysis, and component optimization.
+- **Full Stack Development Intern**, Clínica Maison de Santé, March 2024 – September 2024. Development of web applications and modules, KPI and NPS analysis, and component optimization.
 - **Junior Full Stack Developer**, National University of San Marcos, Faculty of Accounting Sciences, May 2023 – December 2023. REST API in PHP and a React frontend.
 
 ## 🎓 Education
@@ -36,11 +36,12 @@ Full Stack Developer, Bachelor's degree in Systems Engineering (UNMSM), with mor
 - API Security Architect, API Academy (2023).
 - API Designer, API Academy (2023).
 - Scrum Foundation, SCRUMstudy – VMEdu (2022).
+- EF SET English Certificate, EF SET (November 2026): 61/100 (C1 Advanced).
 
 ## 🌐 Languages
 
 - Spanish: native.
-- English: A2 (certified), advanced technical reading.
+- English: C1.
 
 ## 📫 Contact
 

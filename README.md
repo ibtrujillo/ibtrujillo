@@ -24,7 +24,7 @@ Desarrollador Full Stack, bachiller en Ingeniería de Sistemas (UNMSM), con más
 
 - **Webmaster & Frontend Developer**, Universidad Nacional Mayor de San Marcos, Facultad de Ciencias Económicas, julio 2025 – actualidad. Migración progresiva de sitios web hacia un sistema de gestión de contenido con IA, gestión de recursos digitales e integración de analítica web.
 - **Desarrollador Full Stack**, Universidad Nacional Mayor de San Marcos, Facultad de Ciencias Contables, enero 2025 – junio 2025. Aplicativos web en tiempo real sobre arquitectura de contenedores, diseño de base de datos y flujos para automatizar el procesamiento de datos.
-- **Desarrollador Full Stack**, Clínica Maison de Santé, marzo 2024 – septiembre 2024. Desarrollo de aplicativos y módulos web, análisis de KPI y NPS, y optimización de componentes.
+- **Practicante en Desarrollo Full Stack**, Clínica Maison de Santé, marzo 2024 – septiembre 2024. Desarrollo de aplicativos y módulos web, análisis de KPI y NPS, y optimización de componentes.
 - **Desarrollador Junior Full Stack**, Universidad Nacional Mayor de San Marcos, Facultad de Ciencias Contables, mayo 2023 – diciembre 2023. API REST en PHP y frontend en React.
 
 ## 🎓 Formación
@@ -36,11 +36,12 @@ Desarrollador Full Stack, bachiller en Ingeniería de Sistemas (UNMSM), con más
 - API Security Architect, API Academy (2023).
 - API Designer, API Academy (2023).
 - Scrum Foundation, SCRUMstudy – VMEdu (2022).
+- EF SET English Certificate, EF SET (noviembre 2026): 61/100 (C1 Advanced).
 
 ## 🌐 Idiomas
 
 - Español: nativo.
-- Inglés: A2 (certificado), lectura técnica avanzada.
+- Inglés: C1.
 
 ## 📫 Contacto
 
